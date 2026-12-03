@@ -53,8 +53,8 @@
 		font-weight: var(--font-weight-semibold);
 	}
 
-	&.medium {
-		font-weight: var(--font-weight-medium);
+	&.regular {
+		font-weight: var(--font-weight-regular);
 	}
 
 	&.default {

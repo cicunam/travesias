@@ -17,6 +17,8 @@
 /* Elementos */
 
 @import './elements/text.css';
+@import './elements/title.css';
+@import './elements/button.css';
 
 /* RESET */
 

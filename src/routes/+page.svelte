@@ -1,3 +1,107 @@
-<h1 class="title">Welcome to SvelteKit</h1>
+<!-- ==================== TITLE ==================== -->
 
-<p class="text">Visit <a href="https://svelte.dev/docs/kit">svelte.dev/docs/kit</a> to read the documentation</p>
+<!-- Predeterminado -->
+<h1 class="title">Título: Predeterminado</h1>
+
+<br/>
+
+<!-- Huge -->
+<h1 class="title huge heavy">Título: Enorme Heavy</h1>
+<h1 class="title huge bold">Título: Enorme Bold</h1>
+<h1 class="title huge semibold">Título: Enorme Semibold</h1>
+<h1 class="title huge regular">Título: Enorme Regular</h1>
+<h1 class="title huge default">Título: Enorme Default</h1>
+
+<br/>
+
+<!-- Large -->
+<h1 class="title large heavy">Título: Grande Heavy</h1>
+<h1 class="title large bold">Título: Grande Bold</h1>
+<h1 class="title large semibold">Título: Grande Semibold</h1>
+<h1 class="title large regular">Título: Grande Regular</h1>
+<h1 class="title large default">Título: Grande Default</h1>
+
+<br/>
+
+<!-- Medium -->
+<h1 class="title medium heavy">Título: Mediano Heavy</h1>
+<h1 class="title medium bold">Título: Mediano Bold</h1>
+<h1 class="title medium semibold">Título: Mediano Semibold</h1>
+<h1 class="title medium regular">Título: Mediano Regular</h1>
+<h1 class="title medium default">Título: Mediano Default</h1>
+
+<br/>
+
+<!-- Small -->
+<h1 class="title small heavy">Título: Pequeño Heavy</h1>
+<h1 class="title small bold">Título: Pequeño Bold</h1>
+<h1 class="title small semibold">Título: Pequeño Semibold</h1>
+<h1 class="title small regular">Título: Pequeño Regular</h1>
+<h1 class="title small default">Título: Pequeño Default</h1>
+
+<br/>
+
+<!-- Tiny -->
+<h1 class="title tiny heavy">Título: Diminuto Heavy</h1>
+<h1 class="title tiny bold">Título: Diminuto Bold</h1>
+<h1 class="title tiny semibold">Título: Diminuto Semibold</h1>
+<h1 class="title tiny regular">Título: Diminuto Regular</h1>
+<h1 class="title tiny default">Título: Diminuto Default</h1>
+
+<br/>
+
+<!-- ==================== TEXT ==================== -->
+
+<!-- Predeterminado -->
+<p class="text">Texto escrito con tipografía: Predeterminada</p>
+
+<br/>
+
+<!-- Large -->
+<p class="text large heavy">Texto escrito con tipografía: Grande Heavy</p>
+<p class="text large bold">Texto escrito con tipografía: Grande Bold</p>
+<p class="text large semibold">Texto escrito con tipografía: Grande Semibold</p>
+<p class="text large regular">Texto escrito con tipografía: Grande Regular</p>
+<p class="text large default">Texto escrito con tipografía: Grande Default</p>
+
+<br/>
+
+<!-- Medium -->
+<p class="text medium heavy">Texto escrito con tipografía: Mediana Heavy</p>
+<p class="text medium bold">Texto escrito con tipografía: Mediana Bold</p>
+<p class="text medium semibold">Texto escrito con tipografía: Mediana Semibold</p>
+<p class="text medium regular">Texto escrito con tipografía: Mediana Regular</p>
+<p class="text medium default">Texto escrito con tipografía: Mediana Default</p>
+
+<br/>
+
+<!-- Small -->
+<p class="text small heavy">Texto escrito con tipografía: Pequeña Heavy</p>
+<p class="text small bold">Texto escrito con tipografía: Pequeña Bold</p>
+<p class="text small semibold">Texto escrito con tipografía: Pequeña Semibold</p>
+<p class="text small regular">Texto escrito con tipografía: Pequeña Regular</p>
+<p class="text small default">Texto escrito con tipografía: Pequeña Default</p>
+
+<br/>
+
+<!-- Tiny -->
+<p class="text tiny heavy">Texto escrito con tipografía: Diminuta Heavy</p>
+<p class="text tiny bold">Texto escrito con tipografía: Diminuta Bold</p>
+<p class="text tiny semibold">Texto escrito con tipografía: Diminuta Semibold</p>
+<p class="text tiny regular">Texto escrito con tipografía: Diminuta Regular</p>
+<p class="text tiny default">Texto escrito con tipografía: Diminuta Default</p>
+
+
+<button class="button purple large pill">ETIQUETA</button>
+<br/>
+<button class="button black large">ETIQUETA</button>
+<br/>
+<button class="button transparent large">ETIQUETA</button>
+<br/>
+<button class="button black medium">Etiqueta</button>
+<br/>
+<button class="button blue medium">Etiqueta</button>
+<br/>
+<button class="button white medium">Etiqueta</button>
+<br/>
+<button class="button rose small pill">Etiqueta</button>

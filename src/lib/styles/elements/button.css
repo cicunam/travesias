@@ -1,0 +1,152 @@
+/*
+  Travesías
+	Estilos en cascada
+	Elementos - Botones
+	José Esteva <josesteva@cic.unam.mx>
+*/
+
+.button {
+
+	display: inline-flex;
+	padding: 12px 16px;
+	justify-content: center;
+	align-items: center;
+	
+	border-width: 1px;
+	border-style: solid;
+	border-radius: 12px;
+
+	background: var(--color-blanco);
+	box-shadow: 
+		0 2px 4px -2px rgba(0, 0, 0, 0.10),
+		0 4px 6px -1px rgba(0, 0, 0, 0.10);
+
+	font-style: normal;
+
+	/* Color */
+
+	&.black {
+
+		color: var(--color-white);
+		border-color: var(--color-black);
+		background-color: var(--color-black);
+
+		&:hover {
+			background-color: #26344D;		
+		}
+
+	}
+
+	&.blue {
+
+		color: var(--color-white);
+		border-color: var(--color-blue);
+		background-color: var(--color-blue);
+
+		&:hover {
+			background-color: var(--color-blue-dark);
+		}
+
+	}
+
+	&.purple {
+
+		color: var(--color-white);
+		border-color: var(--color-purple-darker);
+		background-color: var(--color-purple);
+
+		&:hover {
+			background-color: var(--color-purple-dark);
+		}
+
+	}
+
+	&.rose {
+
+		color: var(--color-rose);
+		border-color: var(--color-purple-dark);
+		background-color: var(--color-purple-lighter);
+
+		&:hover {
+			border-color: var(--color-purple-darker);
+			background-color: var(--color-purple-light);
+		}
+
+	}
+
+	&.white {
+
+		color: var(--color-blue);
+		border-color: var(--color-muted-light);
+		background-color: var(--color-white);
+
+		&:hover {
+			background-color: var(--color-blue-lighter);
+		}
+
+	}
+
+	&.transparent {
+
+		color: var(--color-muted);
+		border-color: transparent;
+		background-color: transparent;
+		box-shadow: none;
+
+		&:hover {
+			color: var(--color-black);		
+		}
+
+	}
+
+	/* Tamaño */
+
+	&.large {
+
+		padding: 12px 32px;
+
+		font-size: var(--font-label-medium-heavy);
+		font-weight: var(--font-weight-semibold);
+		line-height: var(--font-label-medium-height);
+		letter-spacing: var(--font-label-medium-heavy-tracking);
+
+	}
+
+	&.medium {
+
+		padding: 12px 16px;
+
+		font-size: var(--font-button-small-size);
+		font-weight: var(--font-weight-semibold);
+		line-height: var(--font-button-small-height);
+		letter-spacing: var(--font-label-small-tracking);
+
+	}
+
+	&.small {
+
+		padding: 8px 16px;
+
+		font-size: var(--font-button-small-size);
+		font-weight: var(--font-weight-regular);
+		line-height: var(--font-button-small-height);
+		letter-spacing: var(--font-label-small-tracking);
+
+	}
+
+	/* Forma */
+
+	&.pill {
+
+		border-radius: 9999px;
+		transition: transform 0.2s ease;
+
+	}
+
+	&.pill:hover {
+
+		transform: scale(1.05);
+
+	}
+
+}
