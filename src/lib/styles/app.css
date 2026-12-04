@@ -19,6 +19,8 @@
 @import './elements/text.css';
 @import './elements/title.css';
 @import './elements/button.css';
+@import './elements/checkbox.css';
+@import './elements/input.css';
 
 /* RESET */
 

@@ -1,4 +1,16 @@
+<script>
+
+	import { applyColor } from '#lib/utils/icons.js';
+
+	import iMail from '../lib/assets/icons/mail.svg?raw';
+	import iNote from '../lib/assets/icons/note.svg?raw';
+	import iUsers from '../lib/assets/icons/users.svg?raw';
+
+</script>
 <!-- ==================== TITLE ==================== -->
+
+<h1 class="title large heavy" style="margin: 32px 0;">Títulos<hr/></h1>
+
 
 <!-- Predeterminado -->
 <h1 class="title">Título: Predeterminado</h1>
@@ -52,6 +64,9 @@
 
 <!-- ==================== TEXT ==================== -->
 
+<h1 class="title large heavy" style="margin: 32px 0;">Texto<hr/></h1>
+
+
 <!-- Predeterminado -->
 <p class="text">Texto escrito con tipografía: Predeterminada</p>
 
@@ -91,17 +106,37 @@
 <p class="text tiny regular">Texto escrito con tipografía: Diminuta Regular</p>
 <p class="text tiny default">Texto escrito con tipografía: Diminuta Default</p>
 
+<h1 class="title large heavy" style="margin: 32px 0;">Botones<hr/></h1>
 
-<button class="button purple large pill">ETIQUETA</button>
-<br/>
-<button class="button black large">ETIQUETA</button>
-<br/>
-<button class="button transparent large">ETIQUETA</button>
-<br/>
-<button class="button black medium">Etiqueta</button>
-<br/>
-<button class="button blue medium">Etiqueta</button>
-<br/>
-<button class="button white medium">Etiqueta</button>
-<br/>
-<button class="button rose small pill">Etiqueta</button>
+
+<div style="display: flex; flex-direction: column; align-items: flex-start; gap: 16px; margin: 16px 0;">
+	<button class="button purple large pill">ETIQUETA</button>
+	<button class="button black large">ETIQUETA</button>
+	<button class="button transparent large">ETIQUETA</button>
+	<button class="button black medium">Etiqueta</button>
+	<button class="button blue medium">Etiqueta</button>
+	<button class="button white medium">Etiqueta</button>
+	<button class="button rose small">Etiqueta</button>
+</div>
+
+<h1 class="title large heavy" style="margin: 32px 0;">Casillas de verificación<hr/></h1>
+
+<div style="display: flex; flex-direction: column; align-items: flex-start; gap: 16px; margin: 16px 0;">
+
+	<input type="checkbox" class="checkbox rose" checked>
+	<input type="checkbox" class="checkbox lime" checked>
+	<input type="checkbox" class="checkbox blue" checked>
+	<input type="checkbox" class="checkbox purple" checked>
+	<input type="checkbox" class="checkbox cyan" checked>
+
+</div>
+
+<h1 class="title large heavy" style="margin: 32px 0;">Entrada de datos<hr/></h1>
+
+<div style="display: flex; flex-direction: column; align-items: flex-start; gap: 16px; margin: 16px 0;">
+
+	<input type="text" class="input" style:--icon={applyColor(iMail, '--color-muted-light')} placeholder="fulano@comunidad.unam.mx">
+	<input type="text" class="input" style:--icon={applyColor(iNote, '--color-muted-light')} placeholder="Ej. 987654321">
+	<input type="text" class="input" style:--icon={applyColor(iUsers, '--color-muted-light')} placeholder="Ej. Sofía Martínez Rodríguez">	
+
+</div>	

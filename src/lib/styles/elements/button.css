@@ -1,7 +1,7 @@
 /*
   Travesías
 	Estilos en cascada
-	Elementos - Botones
+	Button (Botón)
 	José Esteva <josesteva@cic.unam.mx>
 */
 
@@ -64,12 +64,12 @@
 	&.rose {
 
 		color: var(--color-rose);
-		border-color: var(--color-purple-dark);
-		background-color: var(--color-purple-lighter);
+		border-color: var(--color-rose-dark);
+		background-color: var(--color-rose-lighter);
 
 		&:hover {
-			border-color: var(--color-purple-darker);
-			background-color: var(--color-purple-light);
+			border-color: var(--color-rose-darker);
+			background-color: var(--color-rose-light);
 		}
 
 	}
