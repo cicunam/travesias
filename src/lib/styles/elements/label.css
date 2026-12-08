@@ -1,0 +1,91 @@
+/*
+  Travesías
+	Estilos en cascada
+	Button (Botón)
+	José Esteva <josesteva@cic.unam.mx>
+*/
+
+.label {
+
+	display: inline-flex;
+
+	font-family: var(--font-family);
+	font-size: var(--font-text-tiny-size);
+	font-style: normal;
+	font-weight: var(--font-weight-semibold);
+	line-height: var(--font-text-tiny-height);
+	letter-spacing: var(--font-text-tiny-tracking);
+
+	&.rose {
+
+		color: var(--color-rose);
+
+	}
+
+	/* Con recuadro */
+
+	&.box {
+
+		padding: 4px 12px;
+
+		border-radius: 6px;
+		border-left-width: 3px;
+		border-left-style: solid;
+
+	}
+
+	/* Color */
+
+	&.lime {
+
+		color: var(--color-lime);
+
+	}
+
+	&.blue {
+
+		color: var(--color-blue);
+
+	}
+
+	&.purple {
+
+		color: var(--color-purple);
+
+	}
+
+	&.cyan {
+
+		color: var(--color-cyan);
+
+	}
+
+	&.box.lime {
+
+		border-left-color: var(--color-lime);
+		background-color: var(--color-lime-light);
+
+	}
+
+	&.box.blue {
+
+		border-left-color: var(--color-blue);
+		background-color: var(--color-blue-light);
+
+	}
+
+	&.box.purple {
+
+		border-left-color: var(--color-purple);
+		background-color: var(--color-purple-light);
+
+	}
+
+	&.box.cyan {
+
+		border-left-color: var(--color-cyan);
+		background-color: var(--color-cyan-light);
+
+	}
+
+}
