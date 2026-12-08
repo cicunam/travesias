@@ -22,131 +22,141 @@
 		0 4px 6px -1px rgba(0, 0, 0, 0.10);
 
 	font-style: normal;
+	
+}
 
-	/* Color */
+.button.black {
 
-	&.black {
+	color: var(--color-white);
+	border-color: var(--color-black);
+	background-color: var(--color-black);
 
-		color: var(--color-white);
-		border-color: var(--color-black);
-		background-color: var(--color-black);
+}
 
-		&:hover {
-			background-color: #26344D;		
-		}
+.button.black:hover {
 
-	}
+	background-color: #26344D;		
 
-	&.blue {
+}
 
-		color: var(--color-white);
-		border-color: var(--color-blue);
-		background-color: var(--color-blue);
+.button.blue {
 
-		&:hover {
-			background-color: var(--color-blue-dark);
-		}
+	color: var(--color-white);
+	border-color: var(--color-blue);
+	background-color: var(--color-blue);
 
-	}
+}
 
-	&.purple {
+.button.blue:hover {
 
-		color: var(--color-white);
-		border-color: var(--color-purple-darker);
-		background-color: var(--color-purple);
+	background-color: var(--color-blue-dark);
 
-		&:hover {
-			background-color: var(--color-purple-dark);
-		}
+}
 
-	}
+.button.purple {
 
-	&.rose {
+	color: var(--color-white);
+	border-color: var(--color-purple-darker);
+	background-color: var(--color-purple);
 
-		color: var(--color-rose);
-		border-color: var(--color-rose-dark);
-		background-color: var(--color-rose-lighter);
+}
 
-		&:hover {
-			border-color: var(--color-rose-darker);
-			background-color: var(--color-rose-light);
-		}
+.button.purple:hover {
 
-	}
+	background-color: var(--color-purple-dark);
 
-	&.white {
+}
 
-		color: var(--color-blue);
-		border-color: var(--color-muted-light);
-		background-color: var(--color-white);
+.button.rose {
 
-		&:hover {
-			background-color: var(--color-blue-lighter);
-		}
+	color: var(--color-rose);
+	border-color: var(--color-rose-dark);
+	background-color: var(--color-rose-lighter);
 
-	}
+}
 
-	&.transparent {
+.button.rose:hover {
 
-		color: var(--color-muted);
-		border-color: transparent;
-		background-color: transparent;
-		box-shadow: none;
+	border-color: var(--color-rose-darker);
+	background-color: var(--color-rose-light);
 
-		&:hover {
-			color: var(--color-black);		
-		}
+}
 
-	}
+.button.white {
 
-	/* Tamaño */
+	color: var(--color-blue);
+	border-color: var(--color-muted-light);
+	background-color: var(--color-white);
 
-	&.large {
+}
 
-		padding: 12px 32px;
+.button.white:hover {
 
-		font-size: var(--font-label-medium-heavy);
-		font-weight: var(--font-weight-semibold);
-		line-height: var(--font-label-medium-height);
-		letter-spacing: var(--font-label-medium-heavy-tracking);
+	background-color: var(--color-blue-lighter);
 
-	}
+}
 
-	&.medium {
+.button.transparent {
 
-		padding: 12px 16px;
+	color: var(--color-muted);
+	border-color: transparent;
+	background-color: transparent;
+	box-shadow: none;
 
-		font-size: var(--font-button-small-size);
-		font-weight: var(--font-weight-semibold);
-		line-height: var(--font-button-small-height);
-		letter-spacing: var(--font-label-small-tracking);
+}
 
-	}
+.button.transparent:hover {
 
-	&.small {
+	color: var(--color-black);		
 
-		padding: 8px 16px;
+}
 
-		font-size: var(--font-button-small-size);
-		font-weight: var(--font-weight-regular);
-		line-height: var(--font-button-small-height);
-		letter-spacing: var(--font-label-small-tracking);
+/* Tamaño */
 
-	}
+.button.large {
 
-	/* Forma */
+	padding: 12px 32px;
 
-	&.pill {
+	font-size: var(--font-label-medium-heavy);
+	font-weight: var(--font-weight-semibold);
+	line-height: var(--font-label-medium-height);
+	letter-spacing: var(--font-label-medium-heavy-tracking);
 
-		border-radius: 9999px;
-		transition: transform 0.2s ease;
+}
 
-	}
+.button.medium {
 
-	&.pill:hover {
+	padding: 12px 16px;
 
-		transform: scale(1.05);
+	font-size: var(--font-button-small-size);
+	font-weight: var(--font-weight-semibold);
+	line-height: var(--font-button-small-height);
+	letter-spacing: var(--font-label-small-tracking);
 
-	}
+}
+
+.button.small {
+
+	padding: 8px 16px;
+
+	font-size: var(--font-button-small-size);
+	font-weight: var(--font-weight-regular);
+	line-height: var(--font-button-small-height);
+	letter-spacing: var(--font-label-small-tracking);
+
+}
+
+/* Forma */
+
+.button.pill {
+
+	border-radius: 9999px;
+	transition: transform 0.2s ease;
+
+}
+
+.button.pill:hover {
+
+	transform: scale(1.05);
 
 }
