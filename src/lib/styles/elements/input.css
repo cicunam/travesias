@@ -18,7 +18,7 @@
   background-color: var(--color-white);
   background-image: var(--icon, none);
   background-position: 12px center;
-  background-size: 18px 18px;
+  background-size: 16px 16px;
   background-repeat: no-repeat;
 
   /* Tipografía */
@@ -26,18 +26,24 @@
   letter-spacing: var(--font-text-tracking);
   color: var(--color-black);
 
-  /* Si existe la variable --icon, automáticamente aplica el padding izquierdo */
-  &[style*="--icon"] {
-    padding-left: 38px;
-  }
+}
 
-  &::placeholder {
-    color: var(--color-muted-light);
-  }
+/* Si existe la variable --icon, automáticamente aplica el padding izquierdo */
+.input[style*="--icon"] {
 
-  &:focus {
-    border-color: var(--color-blue);
-    box-shadow: inset 0 0 0 2px var(--color-blue);
-  }
+  padding-left: 38px;
+
+}
+
+.input::placeholder {
+
+  color: var(--color-muted-light);
+
+}
+
+.input:focus {
+
+  border-color: var(--color-blue);
+  box-shadow: inset 0 0 0 2px var(--color-blue);
 
 }

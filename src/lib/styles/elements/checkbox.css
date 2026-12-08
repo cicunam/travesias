@@ -19,49 +19,64 @@
   background-color: transparent;
   cursor: pointer;
   margin: 0;
+  
+}
 
-  /* Color: Rose */
-  &.rose {
-    border-color: var(--color-rose);
+/* Color */
 
-    &:checked {
-      background-image: radial-gradient(circle, var(--color-rose) 4.5px, transparent 5px);
-    }
-  }
+.checkbox.rose {
+  
+  border-color: var(--color-rose);
+  
+}
 
-  /* Color: Lime */
-  &.lime {
-    border-color: var(--color-lime);
+.checkbox.rose:checked {
 
-    &:checked {
-      background-image: radial-gradient(circle, var(--color-lime) 4.5px, transparent 5px);
-    }
-  }
+  background-image: radial-gradient(circle, var(--color-rose) 4.5px, transparent 5px);
+}
 
-  /* Color: Blue */
-  &.blue {
-    border-color: var(--color-blue);
+.checkbox.lime {
 
-    &:checked {
-      background-image: radial-gradient(circle, var(--color-blue) 4.5px, transparent 5px);
-    }
-  }
+  border-color: var(--color-lime);
+  
+}
 
-  /* Color: Purple */
-  &.purple {
-    border-color: var(--color-purple);
+.checkbox.lime:checked {
 
-    &:checked {
-      background-image: radial-gradient(circle, var(--color-purple) 4.5px, transparent 5px);
-    }
-  }
+  background-image: radial-gradient(circle, var(--color-lime) 4.5px, transparent 5px);
 
-  /* Color: Cyan */
-  &.cyan {
-    border-color: var(--color-cyan);
+}
 
-    &:checked {
-      background-image: radial-gradient(circle, var(--color-cyan) 4.5px, transparent 5px);
-    }
-  }
+.checkbox.blue {
+
+  border-color: var(--color-blue);
+
+}
+
+.checkbox.blue:checked {
+  background-image: radial-gradient(circle, var(--color-blue) 4.5px, transparent 5px);
+}
+
+.checkbox.purple {
+
+  border-color: var(--color-purple);
+  
+}
+
+.checkbox.purple:checked {
+
+  background-image: radial-gradient(circle, var(--color-purple) 4.5px, transparent 5px);
+
+}
+
+.checkbox.cyan {
+
+  border-color: var(--color-cyan);
+  
+}
+
+.checkbox.cyan:checked {
+
+  background-image: radial-gradient(circle, var(--color-cyan) 4.5px, transparent 5px);
+
 }

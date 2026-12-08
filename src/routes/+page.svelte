@@ -1,6 +1,6 @@
 <script>
 
-	import { applyColor } from '#lib/utils/icons.js';
+	import { icon } from '#lib';
 
 	import iMail from '../lib/assets/icons/mail.svg?raw';
 	import iNote from '../lib/assets/icons/note.svg?raw';
@@ -135,9 +135,10 @@
 
 <div style="display: flex; flex-direction: column; align-items: flex-start; gap: 16px; margin: 16px 0;">
 
-	<input type="text" class="input" style:--icon={applyColor(iMail, '--color-muted-light')} placeholder="fulano@comunidad.unam.mx">
-	<input type="text" class="input" style:--icon={applyColor(iNote, '--color-muted-light')} placeholder="Ej. 987654321">
-	<input type="text" class="input" style:--icon={applyColor(iUsers, '--color-muted-light')} placeholder="Ej. Sofía Martínez Rodríguez">	
+	<!-- <input type="text" class="input" style:--icon={applyProps(iMail, '--color-muted-light')} placeholder="fulano@comunidad.unam.mx"> -->
+	<input type="text" class="input" use:icon={{ svg: iMail }} placeholder="fulano@comunidad.unam.mx">
+	<input type="text" class="input" use:icon={{ svg: iNote }} placeholder="Ej. 987654321">
+	<input type="text" class="input" use:icon={{ svg: iUsers }} placeholder="Ej. Sofía Martínez Rodríguez">	
 
 </div>
 
@@ -163,7 +164,7 @@
 
 <h1 class="title large heavy" style="margin: 32px 0;">Lista de selección<hr/></h1>
 
-<select class="select" style:--icon={applyColor(iUsers, '--color-muted-light')} placeholder="Selecciona un número">
+<select class="select" use:icon={{ svg: iUsers }} placeholder="Selecciona un número">
 	<option>Uno</option>
 	<option>Dos</option>
 	<option>Tres</option>
