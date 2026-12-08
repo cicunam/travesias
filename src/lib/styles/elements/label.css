@@ -16,12 +16,6 @@
 	line-height: var(--font-text-tiny-height);
 	letter-spacing: var(--font-text-tiny-tracking);
 
-	&.rose {
-
-		color: var(--color-rose);
-
-	}
-
 	/* Con recuadro */
 
 	&.box {
@@ -35,6 +29,12 @@
 	}
 
 	/* Color */
+
+	&.rose {
+
+		color: var(--color-rose);
+
+	}
 
 	&.lime {
 
@@ -57,6 +57,13 @@
 	&.cyan {
 
 		color: var(--color-cyan);
+
+	}
+
+	&.box.rose {
+
+		border-left-color: var(--color-rose);
+		background-color: var(--color-rose-light);
 
 	}
 

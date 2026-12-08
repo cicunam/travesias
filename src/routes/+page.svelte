@@ -139,4 +139,27 @@
 	<input type="text" class="input" style:--icon={applyColor(iNote, '--color-muted-light')} placeholder="Ej. 987654321">
 	<input type="text" class="input" style:--icon={applyColor(iUsers, '--color-muted-light')} placeholder="Ej. Sofía Martínez Rodríguez">	
 
-</div>	
+</div>
+
+<h1 class="title large heavy" style="margin: 32px 0;">Etiquetas<hr/></h1>
+
+<div style="display: flex; flex-direction: column; align-items: flex-start; gap: 16px; margin: 16px 0;">
+
+	<!-- Etiqueta base -->
+	<span class="label">Etiqueta</span>
+
+	<span class="label rose">Etiqueta</span>
+	<span class="label box rose">Etiqueta</span>
+	<span class="label lime">Etiqueta</span>
+	<span class="label box lime">Etiqueta</span>
+	<span class="label blue">Etiqueta</span>
+	<span class="label box blue">Etiqueta</span>
+	<span class="label purple">Etiqueta</span>
+	<span class="label box purple">Etiqueta</span>
+	<span class="label cyan">Etiqueta</span>
+	<span class="label box cyan">Etiqueta</span>
+
+</div>
+
+
+
