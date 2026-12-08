@@ -131,7 +131,7 @@
 
 </div>
 
-<h1 class="title large heavy" style="margin: 32px 0;">Entrada de datos<hr/></h1>
+<h1 class="title large heavy" style="margin: 32px 0;">Cajas de texto<hr/></h1>
 
 <div style="display: flex; flex-direction: column; align-items: flex-start; gap: 16px; margin: 16px 0;">
 

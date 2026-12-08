@@ -64,6 +64,16 @@
 
 }
 
+/*
+.select option {
+  font-family: var(--font-family);
+  font-size: var(--font-text-small-size);
+  font-weight: var(--font-weight-regular);
+  color: var(--color-black);
+  background-color: var(--color-white);
+} */
+
+
 /* Si existe la variable --icon, ajusta el padding izquierdo */
 .select[style*="--icon"] {
 	padding-left: 38px;
