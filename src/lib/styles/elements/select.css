@@ -1,0 +1,78 @@
+/*
+  Travesías
+	Estilos en cascada
+	Select (Lista de selección)
+	José Esteva <josesteva@cic.unam.mx>
+*/
+
+.select {
+  box-sizing: border-box;
+  padding: 12px 32px 12px 12px;
+  cursor: pointer;
+
+  /* Fallback para navegadores sin soporte y estándar moderno para estilizar el menú */
+  appearance: none;
+  appearance: base-select;
+
+  border: 1px solid var(--color-muted-light);
+  border-radius: 12px;
+  outline: none;
+
+  /* Fondo base + icono izquierdo opcional + flecha derecha */
+  background-color: var(--color-white);
+  background-image: 
+    var(--icon, linear-gradient(transparent, transparent)),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23999999' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+  background-position: 12px center, right 12px center;
+  background-size: 18px 18px, 16px 16px;
+  background-repeat: no-repeat;
+
+  /* Tipografía */
+  font: var(--font-weight-regular) var(--font-text-small-size)/var(--font-text-small-height) var(--font-family);
+  letter-spacing: var(--font-text-tracking);
+  color: var(--color-black);
+
+  /* Si existe la variable --icon, ajusta el padding izquierdo */
+  &[style*="--icon"] {
+    padding-left: 38px;
+  }
+
+  /* Simula el color del placeholder cuando no hay opción seleccionada */
+  &:invalid {
+    color: var(--color-muted-light);
+  }
+
+  /* Estado activo / focus (equivalente al borde de 3px en Figma) */
+  &:focus {
+    border-color: var(--color-blue);
+    box-shadow: inset 0 0 0 2px var(--color-blue);
+  }
+
+  /* Oculta la flecha por defecto que genera base-select para conservar la tuya */
+  &::picker-icon {
+    display: none;
+  }
+
+  /* Estilo de la lista desplegable (navegadores con soporte para base-select) */
+  &::picker(select) {
+    border: 1px solid var(--color-muted-light);
+    border-radius: 0;
+    background-color: var(--color-white);
+    font: var(--font-weight-regular) var(--font-text-small-size)/var(--font-text-small-height) var(--font-family);
+    letter-spacing: var(--font-text-tracking);
+  }
+
+  /* Estilo de cada opción (funciona tanto en base-select como de respaldo clásico) */
+  & option {
+    padding: 10px 12px;
+    font: var(--font-weight-regular) var(--font-text-small-size)/var(--font-text-small-height) var(--font-family);
+    letter-spacing: var(--font-text-tracking);
+    color: var(--color-black);
+    background-color: var(--color-white);
+  }
+
+  & option:hover,
+  & option:checked {
+    background-color: var(--color-blue-light);
+  }
+}

@@ -161,5 +161,28 @@
 
 </div>
 
+<h1 class="title large heavy" style="margin: 32px 0;">Lista de selección<hr/></h1>
+
+<select class="select" style:--icon={applyColor(iUsers, '--color-muted-light')} placeholder="Selecciona un número">
+	<option>Uno</option>
+	<option>Dos</option>
+	<option>Tres</option>
+	<option>Cuatro</option>
+	<option>Cinco</option>
+</select>
+
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+
+
+
 
 
