@@ -5,67 +5,89 @@
 	José Esteva <josesteva@cic.unam.mx>
 */
 
+/* PREDETERMINADO */
+
 .title {
 
-	/* PREDETERMINADO */
+
 
 	font-size: var(--font-title-medium-size);
 	line-height: var(--font-title-medium-height);
 	letter-spacing: var(--font-title-tracking);
 	font-weight: var(--font-weight-regular);
 
-	/* TAMAÑOS */
+}
 
-	&.huge {
-		font-size: var(--font-title-huge-size);
-		line-height: var(--font-title-huge-height);
-		letter-spacing: var(--font-title-huge-tracking);
-	}
+/* TAMAÑOS */
 
-	&.large {
-		font-size: var(--font-title-large-size);
-		line-height: var(--font-title-large-height);
-		letter-spacing: var(--font-title-large-tracking);
-	}
+.title.huge {
 
-	&.medium {
-		font-size: var(--font-title-medium-size);
-		line-height: var(--font-title-medium-height);
-		letter-spacing: var(--font-title-medium-tracking);
-	}
+	font-size: var(--font-title-huge-size);
+	line-height: var(--font-title-huge-height);
+	letter-spacing: var(--font-title-huge-tracking);
 
-	&.small {
-		font-size: var(--font-title-small-size);
-		line-height: var(--font-title-small-height);
-		letter-spacing: var(--font-title-small-tracking);
-	}
+}
 
-	&.tiny {
-		font-size: var(--font-title-tiny-size);
-		line-height: var(--font-title-tiny-height);
-		letter-spacing: var(--font-title-tiny-tracking);
-	}
+.title.large {
 
-	/* PESOS */
+	font-size: var(--font-title-large-size);
+	line-height: var(--font-title-large-height);
+	letter-spacing: var(--font-title-large-tracking);
 
-	&.heavy {
-		font-weight: var(--font-weight-heavy);
-	}
+}
 
-	&.bold {
-		font-weight: var(--font-weight-bold);
-	}
+.title.medium {
 
-	&.semibold {
-		font-weight: var(--font-weight-semibold);
-	}
+	font-size: var(--font-title-medium-size);
+	line-height: var(--font-title-medium-height);
+	letter-spacing: var(--font-title-medium-tracking);
 
-	&.regular {
-		font-weight: var(--font-weight-regular);
-	}
+}
 
-	&.default {
-		font-weight: var(--font-weight-default);
-	}	
+.title.small {
 
+	font-size: var(--font-title-small-size);
+	line-height: var(--font-title-small-height);
+	letter-spacing: var(--font-title-small-tracking);
+
+}
+
+.title.tiny {
+
+	font-size: var(--font-title-tiny-size);
+	line-height: var(--font-title-tiny-height);
+	letter-spacing: var(--font-title-tiny-tracking);
+
+}
+
+/* PESOS */
+
+.title.heavy {
+
+	font-weight: var(--font-weight-heavy);
+
+}
+
+.title.bold {
+
+	font-weight: var(--font-weight-bold);
+
+}
+
+.title.semibold {
+
+	font-weight: var(--font-weight-semibold);
+
+}
+
+.title.regular {
+
+	font-weight: var(--font-weight-regular);
+
+}
+
+.title.default {
+
+	font-weight: var(--font-weight-default);
+	
 }
